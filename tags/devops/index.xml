@@ -6,10 +6,10 @@
     <description>Recent content in Devops on KuBe Or Not To Be</description>
     <image>
       <title>KuBe Or Not To Be</title>
-      <url>https://kubeornotto.be/apple-touch-icon.png</url>
-      <link>https://kubeornotto.be/apple-touch-icon.png</link>
+      <url>https://kubeornotto.be/images/og-default.png</url>
+      <link>https://kubeornotto.be/images/og-default.png</link>
     </image>
-    <generator>Hugo -- 0.152.2</generator>
+    <generator>Hugo -- 0.172.3</generator>
     <language>en-us</language>
     <lastBuildDate>Thu, 01 Jan 2026 20:55:57 -0500</lastBuildDate>
     <atom:link href="https://kubeornotto.be/tags/devops/index.xml" rel="self" type="application/rss+xml" />

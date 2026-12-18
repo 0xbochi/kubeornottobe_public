@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="KuBe Or Not To Be">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="rgb(124, 58, 237)"/><stop offset="1" stop-color="rgb(59, 0, 128)"/></linearGradient>
+    <clipPath id="k"><rect x="165.89" y="129.84" width="189.24" height="252.31"/></clipPath>
+    <clipPath id="a"><rect x="213.20" y="0" width="512" height="512"/></clipPath>
+  </defs>
+  
+  <polygon points="256.00,67.14 419.56,161.57 419.56,350.43 256.00,444.86 92.44,350.43 92.44,161.57" fill="url(#g)" stroke="url(#g)" stroke-width="63.08" stroke-linejoin="round"/>
+  <g clip-path="url(#k)" fill="rgb(255, 212, 0)"><polygon points="165.89,129.84 214.32,129.84 214.32,382.16 165.89,382.16"/><g clip-path="url(#a)"><polygon points="207.43,287.50 410.73,113.45 376.08,72.98 172.78,247.03"/><polygon points="248.95,205.98 347.52,444.38 396.75,424.03 298.19,185.63"/></g></g>
+</svg>

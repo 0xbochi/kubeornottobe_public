@@ -6,13 +6,20 @@
     <description>Recent content on KuBe Or Not To Be</description>
     <image>
       <title>KuBe Or Not To Be</title>
-      <url>https://kubeornotto.be/apple-touch-icon.png</url>
-      <link>https://kubeornotto.be/apple-touch-icon.png</link>
+      <url>https://kubeornotto.be/images/og-default.png</url>
+      <link>https://kubeornotto.be/images/og-default.png</link>
     </image>
-    <generator>Hugo -- 0.152.2</generator>
+    <generator>Hugo -- 0.172.3</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 01 Jan 2026 20:55:57 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://kubeornotto.be/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How I use AI</title>
+      <link>https://kubeornotto.be/ai/</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://kubeornotto.be/ai/</guid>
+      <description>What the AI level shown at the top of each article means.</description>
+    </item>
     <item>
       <title>Passing the CKA: My Battle-Tested Playbook (18 Months Later)</title>
       <link>https://kubeornotto.be/posts/cka-no-fluff-playbook/</link>

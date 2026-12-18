@@ -6,20 +6,13 @@
     <description>Recent content in Tags on KuBe Or Not To Be</description>
     <image>
       <title>KuBe Or Not To Be</title>
-      <url>https://kubeornotto.be/apple-touch-icon.png</url>
-      <link>https://kubeornotto.be/apple-touch-icon.png</link>
+      <url>https://kubeornotto.be/images/og-default.png</url>
+      <link>https://kubeornotto.be/images/og-default.png</link>
     </image>
-    <generator>Hugo -- 0.152.2</generator>
+    <generator>Hugo -- 0.172.3</generator>
     <language>en-us</language>
     <lastBuildDate>Thu, 01 Jan 2026 20:55:57 -0500</lastBuildDate>
     <atom:link href="https://kubeornotto.be/tags/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Certification</title>
-      <link>https://kubeornotto.be/tags/certification/</link>
-      <pubDate>Thu, 01 Jan 2026 20:55:57 -0500</pubDate>
-      <guid>https://kubeornotto.be/tags/certification/</guid>
-      <description></description>
-    </item>
     <item>
       <title>Cka</title>
       <link>https://kubeornotto.be/tags/cka/</link>
@@ -32,20 +25,6 @@
       <link>https://kubeornotto.be/tags/devops/</link>
       <pubDate>Thu, 01 Jan 2026 20:55:57 -0500</pubDate>
       <guid>https://kubeornotto.be/tags/devops/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>K8s</title>
-      <link>https://kubeornotto.be/tags/k8s/</link>
-      <pubDate>Thu, 01 Jan 2026 20:55:57 -0500</pubDate>
-      <guid>https://kubeornotto.be/tags/k8s/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Kubernetes</title>
-      <link>https://kubeornotto.be/tags/kubernetes/</link>
-      <pubDate>Thu, 01 Jan 2026 20:55:57 -0500</pubDate>
-      <guid>https://kubeornotto.be/tags/kubernetes/</guid>
       <description></description>
     </item>
     <item>

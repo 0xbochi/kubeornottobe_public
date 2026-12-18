@@ -2,17 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://kubeornotto.be/ai/</loc>
+    <lastmod>2026-12-18T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>https://kubeornotto.be/</loc>
+    <lastmod>2026-12-18T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
     <loc>https://kubeornotto.be/categories/</loc>
     <lastmod>2026-01-01T20:55:57-05:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url><url>
     <loc>https://kubeornotto.be/categories/certification/</loc>
-    <lastmod>2026-01-01T20:55:57-05:00</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>https://kubeornotto.be/tags/certification/</loc>
     <lastmod>2026-01-01T20:55:57-05:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -32,22 +37,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url><url>
-    <loc>https://kubeornotto.be/tags/k8s/</loc>
-    <lastmod>2026-01-01T20:55:57-05:00</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>https://kubeornotto.be/</loc>
-    <lastmod>2026-01-01T20:55:57-05:00</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url><url>
     <loc>https://kubeornotto.be/categories/kubernetes/</loc>
-    <lastmod>2026-01-01T20:55:57-05:00</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>https://kubeornotto.be/tags/kubernetes/</loc>
     <lastmod>2026-01-01T20:55:57-05:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
